@@ -1,6 +1,6 @@
-baseURL = 'https://kcti111.github.io/magazine/'
+baseURL = 'https://sinerowa.github.io/magazine/'
 languageCode = 'en-us'
-title = '문화기술 이슈 매거진'
+title = '시내로와 매거진'
 theme = "nomod"
 
 [taxonomies]
