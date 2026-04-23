@@ -1,4 +1,4 @@
-baseURL = 'https://sinerowa.github.io/magazine/'
+baseURL = "https://sinerowa.github.io/magazine/"
 languageCode = 'en-us'
 title = '시내로와 매거진'
 theme = "nomod"
