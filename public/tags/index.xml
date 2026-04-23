@@ -2,59 +2,59 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Explore CT Topics on 시내로와 매거진</title>
-    <link>https://sinerowa.github.io/magazine/tags/</link>
+    <link>http://localhost:1313/magazine/tags/</link>
     <description>Recent content in Explore CT Topics on 시내로와 매거진</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 24 Oct 2025 17:00:55 +0300</lastBuildDate>
-    <atom:link href="https://sinerowa.github.io/magazine/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/magazine/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ai</title>
-      <link>https://sinerowa.github.io/magazine/tags/ai/</link>
+      <link>http://localhost:1313/magazine/tags/ai/</link>
       <pubDate>Fri, 24 Oct 2025 17:00:55 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/ai/</guid>
+      <guid>http://localhost:1313/magazine/tags/ai/</guid>
       <description></description>
     </item>
     <item>
       <title>Technology</title>
-      <link>https://sinerowa.github.io/magazine/tags/technology/</link>
+      <link>http://localhost:1313/magazine/tags/technology/</link>
       <pubDate>Fri, 24 Oct 2025 17:00:55 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/technology/</guid>
+      <guid>http://localhost:1313/magazine/tags/technology/</guid>
       <description></description>
     </item>
     <item>
       <title>Lifestyle</title>
-      <link>https://sinerowa.github.io/magazine/tags/lifestyle/</link>
+      <link>http://localhost:1313/magazine/tags/lifestyle/</link>
       <pubDate>Thu, 25 Sep 2025 15:00:35 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/lifestyle/</guid>
+      <guid>http://localhost:1313/magazine/tags/lifestyle/</guid>
       <description></description>
     </item>
     <item>
       <title>Art</title>
-      <link>https://sinerowa.github.io/magazine/tags/art/</link>
+      <link>http://localhost:1313/magazine/tags/art/</link>
       <pubDate>Thu, 28 Aug 2025 15:01:35 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/art/</guid>
+      <guid>http://localhost:1313/magazine/tags/art/</guid>
       <description></description>
     </item>
     <item>
       <title>Culture</title>
-      <link>https://sinerowa.github.io/magazine/tags/culture/</link>
+      <link>http://localhost:1313/magazine/tags/culture/</link>
       <pubDate>Thu, 14 Aug 2025 17:00:35 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/culture/</guid>
+      <guid>http://localhost:1313/magazine/tags/culture/</guid>
       <description></description>
     </item>
     <item>
       <title>Service</title>
-      <link>https://sinerowa.github.io/magazine/tags/service/</link>
+      <link>http://localhost:1313/magazine/tags/service/</link>
       <pubDate>Fri, 18 Jul 2025 15:01:35 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/service/</guid>
+      <guid>http://localhost:1313/magazine/tags/service/</guid>
       <description></description>
     </item>
     <item>
       <title>Design</title>
-      <link>https://sinerowa.github.io/magazine/tags/design/</link>
+      <link>http://localhost:1313/magazine/tags/design/</link>
       <pubDate>Fri, 13 Jun 2025 17:00:35 +0300</pubDate>
-      <guid>https://sinerowa.github.io/magazine/tags/design/</guid>
+      <guid>http://localhost:1313/magazine/tags/design/</guid>
       <description></description>
     </item>
   </channel>
